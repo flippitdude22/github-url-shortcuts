@@ -14,7 +14,6 @@ Replace `owner/repo` with the repository's actual owner and name.
 | `github.com` → `githubbox.com` | `githubbox.com/owner/repo` | An editor/sandbox view |
 | `github.com` → `deepwiki.com` | `deepwiki.com/owner/repo` | An AI-generated wiki for the repo |
 | `github.com` → `github.dev` | `github.dev/owner/repo` | VS Code in the browser. Pressing `.` on a repo page does the same |
-
 | `github.com` → `github.gg` | `github.gg/owner/repo` | Repository overview with AI-generated architecture and code-quality reports; not a substitute for a security audit ([docs](https://www.github.gg/api)) |
 | `github.com` → `stackblitz.com/github` | `stackblitz.com/github/owner/repo` | Open a compatible public web project in a browser development environment ([docs](https://developer.stackblitz.com/guides/integration/open-from-github)) |
 | Open Bolt and import the GitHub URL | `bolt.new` | AI-assisted web project development; choose GitHub → Import from URL (requires repository push permission; [docs](https://support.bolt.new/integrations/git#import-an-existing-repository)) |
